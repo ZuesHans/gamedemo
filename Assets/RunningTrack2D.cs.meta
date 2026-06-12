@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 92610a8013d94831b05ac474aae33fbb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - trackSprite: {fileID: 21300000, guid: c29a2af02d704182b8d198ee851fa9f0, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
